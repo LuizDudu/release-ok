@@ -1,0 +1,12 @@
+{
+    "name": "luizdudu/release-ok",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Luizdudu\\ReleaseOk\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {}
+}
